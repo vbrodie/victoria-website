@@ -60,7 +60,6 @@ classes: wide
     <div class="portfolio-entry__header">
       <h3>Documentation</h3>
     </div>
-    <div>
     <ul class="portfolio-list">
       <li><a href="/assets/VBrodie_WorkSample_TEDSecurityMgmt.pdf" target="_blank">TED Security Management</a></li>
     </ul>
