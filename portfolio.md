@@ -11,7 +11,7 @@ classes: wide
 </p>
 
 <section class="portfolio-section">
-  <h2>Sevco Security (An Arctic Wolf Company)</h2>
+  <h2>Arctic Wolf (via acquisition of Sevco Security)</h2>
 
   <div class="portfolio-entry">
     <div class="portfolio-entry__header">
@@ -56,7 +56,15 @@ classes: wide
 
 <section class="portfolio-section">
   <h2>Tenex Software Solutions</h2>
-
+  <div class="portfolio-entry">
+    <div class="portfolio-entry__header">
+      <h3>Documentation</h3>
+    </div>
+    <div>
+    <ul class="portfolio-list">
+      <li><a href="/assets/VBrodie_WorkSample_TEDSecurityMgmt.pdf" target="_blank">TED Security Management</a></li>
+    </ul>
+  </div>
   <div class="portfolio-entry">
     <h3>Videos</h3>
     <ul class="portfolio-list">
